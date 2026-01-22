@@ -1,0 +1,3 @@
+/home/shyam/projects/aws-cpp-sqs-processor/build/CMakeFiles/HighThroughputSQSProcessor.dir
+/home/shyam/projects/aws-cpp-sqs-processor/build/CMakeFiles/edit_cache.dir
+/home/shyam/projects/aws-cpp-sqs-processor/build/CMakeFiles/rebuild_cache.dir
