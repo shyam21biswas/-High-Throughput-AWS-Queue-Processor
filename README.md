@@ -16,6 +16,8 @@ Designed for reliability in distributed systems with built-in retries, exception
 - Deployable on EC2 Spot Instances using Terraform
 
 ---
+![Demo Preview](DEMO%201.png)
+
 
 ## Technologies
 
